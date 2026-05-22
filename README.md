@@ -48,6 +48,16 @@ Nebula Match is designed as a premium mobile puzzle product that blends elegant 
 
 ---
 
+## Download & Experience
+
+Nebula Match is officially available for Android devices. You can explore the live implementation of our custom physics, state machinery, and UI layout mechanics directly by downloading the production build:
+
+<a href="https://play.google.com/store/apps/details?id=com.yuksgames.nebulamatch" target="_blank">
+  <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="240"/>
+</a>
+
+---
+
 ## Technical Excellence
 
 Nebula Match is engineered with a modular, production-minded structure that separates domain models, state orchestration, service logic, and reusable interface components. This architecture supports rapid feature evolution, predictable maintenance, and stable performance across sessions, while enabling data-informed optimization through integrated analytics and cloud-ready infrastructure.
